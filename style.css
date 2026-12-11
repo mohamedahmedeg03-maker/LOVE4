@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; background: #f7f7f7; color: #bd4567;
+  font-family: Arial, Tahoma, sans-serif; display: flex; justify-content: center;
+  align-items: center; padding: 20px;
+}
+.page { width: 100%; max-width: 700px; text-align: center; }
+h1 { color: #bd4567; font-size: clamp(24px, 5vw, 36px); margin-bottom: 55px; }
+.question-card { min-height: 330px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.cute-character { font-size: clamp(90px, 20vw, 150px); line-height: 1.2; margin-bottom: 20px; filter: drop-shadow(0 5px 3px #00000012); }
+.buttons { width: min(310px, 90%); display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+button { border-radius: 30px; min-width: 105px; padding: 12px 24px; font-size: 17px; cursor: pointer; transition: .18s; }
+.no-btn { background: white; color: #bd4567; border: 1px solid #bd9aa8; }
+.yes-btn { background: #d83e68; color: white; border: 1px solid #d83e68; }
+button:hover { transform: scale(1.04); }
+.hint { color: #a66c80; font-size: 14px; margin-top: 30px; }
+.hidden { display: none !important; }
+.answer { margin: 0 auto; max-width: 520px; padding: 28px 24px; background: white; border-radius: 22px; box-shadow: 0 12px 35px #d83e681c; animation: pop .6s ease; }
+.big-heart { font-size: 75px; animation: beat 1s infinite; }
+.answer h2 { color: #d83e68; }
+.answer p { line-height: 1.8; color: #6d4554; }
+.password { background: #ffe4ef; color: #c6275b; border-radius: 14px; padding: 17px; font-size: 24px; font-weight: bold; margin: 18px 0; }
+.love-note { font-size: 18px; }
+@keyframes pop { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: scale(1); } }
+@keyframes beat { 0%,100% { transform: scale(1); } 50% { transform: scale(1.12); } }
